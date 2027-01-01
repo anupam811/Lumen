@@ -45,29 +45,12 @@
       <h2 class="section-title">The <em>photon</em> as a clock.</h2>
     </div>
 
-    <div class="detail-grid">
-      <div class="prose reveal">
-        <p>A short pulse of laser light is injected into an optical cavity formed by two highly reflective mirrors (R ≈ 0.9995 or better). Inside, the pulse bounces tens of thousands of times, building an effective path length of many kilometres inside a cell only tens of centimetres long.</p>
-        <p>At each pass a tiny fraction of the light is absorbed by the target species and a tiny fraction leaks through the output mirror. We record only the leaking light and watch it decay. The intensity follows a pure exponential:</p>
-        <p style="font-style: italic; text-align:center; margin: 1.5em 0; font-size: 24px;">I(t) = I₀ · exp(−t / τ)</p>
-        <p>By measuring the decay time τ with the absorber present and again without it, the absorption coefficient α is isolated — without any measurement of absolute intensity, and therefore without sensitivity to laser power fluctuations, detector gain drift or window fouling.</p>
-      </div>
-      <div class="reveal">
-        <figure style="margin:0; aspect-ratio: 4/5;">
-          <!-- Uncomment and point to your file when ready:
-          <img src="assets/chem.png" alt="CRDS optical layout" />
-          <img src="assets/chem.gif" alt="CRDS animation" />
-          <video src="assets/crds-video.mp4" autoplay loop muted playsinline></video>
-          -->
-          <div class="placeholder">
-            <div>CRDS schematic / GIF</div>
-            <div style="opacity:0.6; max-width:200px;">Drop into assets/ and uncomment the tag</div>
-            <img src="assets/crds_animation.gif" alt="CRDS process animation" />
-          </div>
-          <figcaption>Fig. 01 — Optical layout of the CRDS bench</figcaption>
-        </figure>
-      </div>
-    </div>
+<div class="reveal">
+  <figure style="margin:0; aspect-ratio: 4/5; background:var(--ink); position:relative; overflow:hidden;">
+    <img src="assets/crds_animation.gif" alt="CRDS process animation" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#0c0d10;" />
+    <figcaption>Fig. 01 — Cavity ring-down process</figcaption>
+  </figure>
+</div>
 
     <dl class="specs reveal">
       <div class="cell"><dt>Sensitivity</dt><dd>α ~ <em>10⁻¹⁰</em> cm⁻¹</dd></div>
