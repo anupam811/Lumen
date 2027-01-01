@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LIF — Laser-Induced Fluorescence | Lumen</title>
+<meta name="description" content="Planar Laser-Induced Fluorescence for 2D scalar, radical and temperature measurements in reactive and non-reactive flows. Quantitative OH-LIF with quenching and VET corrections." />
+<link rel="canonical" href="https://your-domain.example/lif.html" />
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="gl"></canvas>
+<div class="grain"></div>
+
+<nav>
+  <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
+  <ul>
+    <li><a href="crds.html">CRDS</a></li>
+    <li><a href="lif.html" class="active">LIF</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="about.html#contact">Contact</a></li>
+  </ul>
+  <div class="status"><span class="dot-status"></span>LIF · sheet on</div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="kicker reveal">Technique № 02 · Fluorescence</div>
+    <h1 class="reveal">Laser-Induced<br/><em>Fluorescence</em>.</h1>
+    <p class="sub reveal">
+      <span>A thin sheet of light slices through the flow. A tracer or radical absorbs, re-emits, and an intensifier captures the glow pixel by pixel. </span>Not a point — a field.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 01 — Principle</div>
+      <h2 class="section-title">From point to <em>field</em>.</h2>
+    </div>
+
+    <div class="detail-grid">
+      <div class="prose reveal">
+        <p>A pulsed laser is shaped by cylindrical optics into a thin sheet (typically 200–500 μm thick). The sheet crosses the flow. Molecules that absorb at the chosen wavelength are excited and subsequently fluoresce at longer wavelengths.</p>
+        <p>The fluorescence is collected at right angles by a fast lens and imaged onto an intensified CCD (ICCD). A short intensifier gate freezes the motion. The signal at each pixel depends on local concentration, local laser energy, temperature, pressure and the local collisional environment.</p>
+        <p>Quantitative work therefore requires careful choice of excitation scheme, correction for laser absorption across the field, and — especially for radicals such as OH — correction for collisional quenching and vibrational energy transfer (VET).</p>
+      </div>
+      <div class="reveal">
+        <figure style="margin:0; aspect-ratio: 4/5;">
+          <div class="placeholder">
+            <div>LIF schematic / GIF</div>
+            <div style="opacity:0.6; max-width:200px;">Drop into assets/ and uncomment</div>
+          </div>
+          <figcaption>Fig. 01 — Optical layout of the PLIF bench</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <dl class="specs reveal">
+      <div class="cell"><dt>Excitation</dt><dd>Nd:YAG · UV</dd></div>
+      <div class="cell"><dt>Target</dt><dd>OH · acetone · NO…</dd></div>
+      <div class="cell"><dt>Imaging</dt><dd>ICCD · ns gate</dd></div>
+      <div class="cell"><dt>Resolution</dt><dd>~ <em>100 μm</em>/px</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 02 — Reactive flows</div>
+      <h2 class="section-title">Quantitative OH in <em>hydrogen</em> flames.</h2>
+    </div>
+    <div class="prose reveal">
+      <p>At PC2A we established a quantitative OH-LIF methodology that incorporates collisional quenching and vibrational energy transfer corrections, enabling accurate OH radical measurements in atmospheric hydrogen flames.</p>
+      <p>In parallel, a quantitative chemiluminescence framework was developed that links excited-state radical emissions to ground-state radical populations, turning naturally occurring chemiluminescence into a quantitative diagnostic rather than a purely qualitative indicator.</p>
+      <figure>
+        <div class="placeholder">OH-LIF image or hydrogen flame · drop into assets/</div>
+        <figcaption>Fig. 02 — Quantitative OH field (placeholder)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 03 — Non-reactive imaging</div>
+      <h2 class="section-title">Tracers for mixing and <em>temperature</em>.</h2>
+    </div>
+    <div class="prose reveal">
+      <h2>Acetone — mixture fraction &amp; temperature</h2>
+      <p>Acetone vapour fluoresces under UV excitation with a quantum yield that depends strongly on temperature. With known seeding and proper calibration, each pixel becomes a local temperature or mixture-fraction measurement. Two-line variants further improve accuracy.</p>
+      <h2>NO — passive scalar in air</h2>
+      <p>Nitric oxide can serve as a chemically compatible passive scalar in air flows. Its fluorescence yield is well characterised and, under appropriate conditions, quenching corrections remain manageable.</p>
+      <h2>Toluene &amp; fuel tracers</h2>
+      <p>Toluene and similar aromatic tracers are convenient markers for hydrocarbon fuels and evaporating sprays, providing two-dimensional maps of fuel–air mixing under engine-relevant conditions.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 04 — The bench</div>
+      <h2 class="section-title">What sits on the <em>table</em>.</h2>
+    </div>
+    <div class="prose reveal">
+      <h3>Laser &amp; sheet optics</h3>
+      <p>A Q-switched Nd:YAG (often frequency-doubled or -quadrupled) provides the UV pulse. Cylindrical and spherical lenses form the thin sheet; energy is monitored shot-to-shot.</p>
+      <h3>Collection &amp; processing</h3>
+      <p>A UV-capable lens, spectral filtering to reject scatter, gated intensifier and scientific CCD. Every image is dark-subtracted, flat-fielded, energy-normalised and, for quantitative campaigns, corrected for laser absorption and collisional effects.</p>
+      <figure>
+        <div class="placeholder">LIF bench or raw single-shot image · drop into assets/</div>
+        <figcaption>Fig. 03 — Laboratory layout / single-shot fluorescence (placeholder)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 05 — Further reading</div>
+      <h2 class="section-title">Selected <em>references</em>.</h2>
+    </div>
+    <div class="refs reveal">
+      <div class="ref">
+        <div class="num">[1]</div>
+        <div class="cite"><span class="me">Ghosh, A.</span>, Sahay, A., Desgroux, P. &amp; Lamoureux, N. — <em>Quenching-corrected OH quantification in an atmospheric conical hydrogen flame.</em></div>
+        <div class="year">In prep. · 2026</div>
+      </div>
+      <div class="ref">
+        <div class="num">[2]</div>
+        <div class="cite">Eckbreth — <em>Laser Diagnostics for Combustion Temperature and Species.</em></div>
+        <div class="year">Book · 1996</div>
+      </div>
+      <div class="ref">
+        <div class="num">[3]</div>
+        <div class="cite">Thurber &amp; Hanson — <em>Acetone fluorescence: pressure and temperature dependence.</em></div>
+        <div class="year">Appl. Phys. B · related works</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-top">
+    <div class="foot-brand">Lumen<em>.</em></div>
+    <div class="foot-col"><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li></ul></div>
+    <div class="foot-col"><h4>Techniques</h4><ul><li><a href="crds.html">CRDS</a></li><li><a href="lif.html">LIF</a></li></ul></div>
+    <div class="foot-col"><h4>Signal</h4><ul><li><a href="mailto:ghoshanupamg@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/anupam-ghosh-098625a8/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
+    <div>Class 1 laser product · eyewear on.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="gl.js"></script>
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('in'), i * 35);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => io.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CRDS — Cavity Ring-Down Spectroscopy | Lumen</title>
+<meta name="description" content="Cavity Ring-Down Spectroscopy for quantitative absorption measurements in reactive and non-reactive flows. NH₂ radicals in ammonia flames, species in jets, absolute concentrations." />
+<link rel="canonical" href="https://your-domain.example/crds.html" />
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas id="gl"></canvas>
+<div class="grain"></div>
+
+<nav>
+  <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
+  <ul>
+    <li><a href="crds.html" class="active">CRDS</a></li>
+    <li><a href="lif.html">LIF</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="about.html#contact">Contact</a></li>
+  </ul>
+  <div class="status"><span class="dot-status"></span>CRDS · locked</div>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="kicker reveal">Technique № 01 · Absorption</div>
+    <h1 class="reveal">Cavity <em>Ring-Down</em><br/>Spectroscopy.</h1>
+    <p class="sub reveal">
+      <span>Measure not the intensity of light, but the time it takes to disappear. </span>A pulse trapped between two mirrors decays at a rate set by the gas inside — and by nothing else. Absolute, sensitive, non-intrusive.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 01 — Principle</div>
+      <h2 class="section-title">The <em>photon</em> as a clock.</h2>
+    </div>
+
+    <div class="detail-grid">
+      <div class="prose reveal">
+        <p>A short pulse of laser light is injected into an optical cavity formed by two highly reflective mirrors (R ≈ 0.9995 or better). Inside, the pulse bounces tens of thousands of times, building an effective path length of many kilometres inside a cell only tens of centimetres long.</p>
+        <p>At each pass a tiny fraction of the light is absorbed by the target species and a tiny fraction leaks through the output mirror. We record only the leaking light and watch it decay. The intensity follows a pure exponential:</p>
+        <p style="font-style: italic; text-align:center; margin: 1.5em 0; font-size: 24px;">I(t) = I₀ · exp(−t / τ)</p>
+        <p>By measuring the decay time τ with the absorber present and again without it, the absorption coefficient α is isolated — without any measurement of absolute intensity, and therefore without sensitivity to laser power fluctuations, detector gain drift or window fouling.</p>
+      </div>
+      <div class="reveal">
+        <figure style="margin:0; aspect-ratio: 4/5;">
+          <!-- Uncomment and point to your file when ready:
+          <img src="assets/crds-schematic.png" alt="CRDS optical layout" />
+          <img src="assets/crds-animation.gif" alt="CRDS animation" />
+          <video src="assets/crds-video.mp4" autoplay loop muted playsinline></video>
+          -->
+          <div class="placeholder">
+            <div>CRDS schematic / GIF</div>
+            <div style="opacity:0.6; max-width:200px;">Drop into assets/ and uncomment the tag</div>
+          </div>
+          <figcaption>Fig. 01 — Optical layout of the CRDS bench</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <dl class="specs reveal">
+      <div class="cell"><dt>Sensitivity</dt><dd>α ~ <em>10⁻¹⁰</em> cm⁻¹</dd></div>
+      <div class="cell"><dt>Effective path</dt><dd>~ <em>km-scale</em></dd></div>
+      <div class="cell"><dt>Typical use</dt><dd><em>ppm–ppb</em></dd></div>
+      <div class="cell"><dt>Key species</dt><dd>NH<sub>2</sub>, OH, CH<sub>4</sub>…</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 02 — Reactive flows</div>
+      <h2 class="section-title">Radicals in <em>ammonia</em> flames.</h2>
+    </div>
+    <div class="prose reveal">
+      <p>At PC2A (CNRS–University of Lille) we demonstrated the world’s first non-intrusive, spatially resolved quantitative measurement of NH<sub>2</sub> radicals in low-pressure ammonia/oxygen/nitrogen flames using cavity ring-down spectroscopy, reaching ppm-level concentrations.</p>
+      <p>The work required careful treatment of spectral interference, baseline stability and the translation of measured absorption into absolute number density under flame conditions. The same philosophy — absolute absorption without intensity calibration — is transferable to other radicals and to higher-pressure environments when the optical access and cavity design allow.</p>
+      <figure>
+        <div class="placeholder">NH<sub>2</sub> CRDS result or flame photograph · drop into assets/</div>
+        <figcaption>Fig. 02 — Quantitative NH<sub>2</sub> in an ammonia flame (placeholder)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 03 — Non-reactive &amp; industrial</div>
+      <h2 class="section-title">Species, mixing and <em>engine</em> hardware.</h2>
+    </div>
+    <div class="prose reveal">
+      <p>CRDS (and related multi-pass / multi-beam absorption) is equally powerful for passive scalars in turbulent non-reactive flows and for measurements inside practical combustors.</p>
+      <h3>Mixing diagnostics</h3>
+      <p>When a passive scalar (e.g. methane diluted in nitrogen) is injected into a co-flow, absolute absorption yields local concentration without a calibration curve. The data directly constrain mixing models, scalar dissipation rates and PDF closures.</p>
+      <h3>Limited optical access</h3>
+      <p>At the University of Manchester we led the design and deployment of a three-beam infrared absorption instrument for in-situ measurements inside a Rolls-Royce model gas-turbine combustor, obtaining species information without conventional large optical ports. A 128-beam infrared laser absorption tomography system with co-planar geometry was also developed for spatially resolved chemical-species imaging.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 04 — The bench</div>
+      <h2 class="section-title">What sits on the <em>table</em>.</h2>
+    </div>
+    <div class="prose reveal">
+      <h3>Source &amp; cavity</h3>
+      <p>A narrow-linewidth tunable laser (DFB diode or QCL depending on the target transition) is pulsed or rapidly modulated into a high-finesse cavity. Mirror reflectivity and spacer thermal stability set the ultimate baseline. Anti-reflection windows and careful gas handling complete the cell.</p>
+      <h3>Detection</h3>
+      <p>A fast photodetector behind the output mirror captures individual ring-downs. Averaging and careful wavelength scanning across a well-chosen absorption feature yield the spectrum from which α (and thus number density) is extracted.</p>
+      <figure>
+        <div class="placeholder">Bench photograph · drop into assets/</div>
+        <figcaption>Fig. 03 — CRDS bench (placeholder for laboratory image)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head reveal">
+      <div class="section-num">§ 05 — Further reading</div>
+      <h2 class="section-title">Selected <em>references</em>.</h2>
+    </div>
+    <div class="refs reveal">
+      <div class="ref">
+        <div class="num">[1]</div>
+        <div class="cite"><span class="me">Ghosh, A.</span>, Desgroux, P. &amp; Lamoureux, N. — <em>In-situ quantification of NH<sub>2</sub> radicals in low-pressure NH<sub>3</sub>/O<sub>2</sub>/N<sub>2</sub> flames implementing cavity ring-down spectroscopy: challenges &amp; mitigation.</em></div>
+        <div class="year">JAECS · 2026</div>
+      </div>
+      <div class="ref">
+        <div class="num">[2]</div>
+        <div class="cite">O’Keefe &amp; Deacon — <em>Cavity ring-down spectrometer for high-absorption-sensitivity measurements.</em></div>
+        <div class="year">RSI · 1988</div>
+      </div>
+      <div class="ref">
+        <div class="num">[3]</div>
+        <div class="cite">Berden, Peeters &amp; Meijer — <em>Cavity ring-down spectroscopy: experimental schemes and applications.</em></div>
+        <div class="year">IRSP · 2000</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-top">
+    <div class="foot-brand">Lumen<em>.</em></div>
+    <div class="foot-col"><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li></ul></div>
+    <div class="foot-col"><h4>Techniques</h4><ul><li><a href="crds.html">CRDS</a></li><li><a href="lif.html">LIF</a></li></ul></div>
+    <div class="foot-col"><h4>Signal</h4><ul><li><a href="mailto:ghoshanupamg@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/anupam-ghosh-098625a8/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
+    <div>Class 1 laser product · eyewear on.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="gl.js"></script>
+<script>
+  const els = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('in'), i * 35);
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  els.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
