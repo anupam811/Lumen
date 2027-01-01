@@ -1,27 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Text: change the words between tags, e.g. <p>your text</p>
+  - Search "EDIT" to jump to editable blocks
+  - Colours, fonts, sizes: top of style.css
+  - Images: put files in assets/ and use <img src="assets/name.jpg" alt="description">
+  - Menu and footer are repeated in every .html file: change all four
+-->
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Lumen — Non-intrusive Optical Diagnostics for Reactive & Non-Reactive Flows</title>
 <meta name="description" content="Lumen: quantitative laser diagnostics (CRDS, LIF) for species, radicals, temperature and mixing in reactive and non-reactive flows. Research by Dr. Anupam Ghosh." />
 <meta name="keywords" content="CRDS, LIF, optical diagnostics, ammonia combustion, hydrogen flames, cavity ring-down spectroscopy, laser-induced fluorescence, non-intrusive measurement" />
+<!-- EDIT: replace with your GitHub Pages address -->
 <link rel="canonical" href="https://your-domain.example/" />
 <meta property="og:title" content="Lumen — Optical Diagnostics for Flows" />
 <meta property="og:description" content="Seeing the invisible inside reactive and non-reactive flows." />
 <meta property="og:type" content="website" />
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<canvas id="gl"></canvas>
-<div class="grain"></div>
 
+<!-- EDIT: top menu -->
 <nav>
   <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
   <ul>
@@ -36,6 +41,7 @@
 <main>
 
   <!-- HERO -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="hero">
     <div class="hero-meta reveal">
       <div>Optical Diagnostics · Reactive &amp; Non-Reactive Flows</div>
@@ -52,12 +58,12 @@
       <div class="lede reveal">
         <span>Laser-based spectroscopy for quantitative measurements in reacting and non-reacting flows — </span>radicals, species, temperature and mixing, without disturbing the system. <span>One philosophy: let light do the work.</span>
       </div>
-      <div class="scroll reveal">Scroll to descend</div>
-      <div class="hero-index reveal">◐ 2027<br/>CRDS · LIF · Chemiluminescence</div>
+            <div class="hero-index reveal">◐ 2027<br/>CRDS · LIF · Chemiluminescence</div>
     </div>
   </section>
 
   <!-- PURPOSE / INTRO -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 01 — Purpose</div>
@@ -70,7 +76,8 @@
         <p>Lumen presents the principles, practical layouts and real research applications of two core non-intrusive techniques: <em>cavity ring-down spectroscopy</em> (point-wise absolute absorption) and <em>laser-induced fluorescence</em> (planar imaging of scalars and temperature). The material is written for researchers, industrial R&amp;D teams and anyone who needs to understand what can — and cannot — be measured optically inside a reacting flow.</p>
       </div>
       <div class="reveal">
-        <figure style="margin:0; aspect-ratio: 4/5;">
+        <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
+        <figure>
           <div class="placeholder">
             <div>Schematic overview</div>
             <div style="opacity:0.6; max-width:220px; line-height:1.5;">Drop a high-level optical layout or flow schematic into assets/</div>
@@ -97,6 +104,7 @@
   </section>
 
   <!-- TECHNIQUES -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 02 — Techniques</div>
@@ -120,6 +128,7 @@
   </section>
 
   <!-- WHAT CAN BE MEASURED -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 03 — Capability</div>
@@ -134,11 +143,11 @@
         <li>Soot volume fraction via laser-induced incandescence</li>
         <li>Validation data for chemical-kinetic mechanisms and turbulent-mixing models</li>
       </ul>
-      <p>Placeholders for schematics, GIFs and photographs are left throughout the site so you can drop in laboratory images later.</p>
-    </div>
+          </div>
   </section>
 
   <!-- CTA -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="cta-block" id="contact">
     <div class="section-num reveal" style="margin-bottom: 40px;">§ 04 — Correspondence</div>
     <h2 class="section-title reveal" style="font-size: clamp(42px, 7vw, 110px);">Let us <em>illuminate</em><br/>the next flow.</h2>
@@ -149,6 +158,7 @@
 
 </main>
 
+<!-- EDIT: footer links -->
 <footer>
   <div class="foot-top">
     <div class="foot-brand">Lumen<em>.</em></div>
@@ -178,23 +188,9 @@
   </div>
   <div class="foot-bottom">
     <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
-    <div>Class 1 laser product · eyewear on.</div>
+    <div>Laser diagnostics for reacting and non-reacting flows</div>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="gl.js"></script>
-<script>
-  const els = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e, i) => {
-      if (e.isIntersecting) {
-        setTimeout(() => e.target.classList.add('in'), i * 35);
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  els.forEach(el => io.observe(el));
-</script>
 </body>
 </html>
