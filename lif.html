@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Text: change the words between tags, e.g. <p>your text</p>
+  - Search "EDIT" to jump to editable blocks
+  - Colours, fonts, sizes: top of style.css
+  - Images: put files in assets/ and use <img src="assets/name.jpg" alt="description">
+  - Menu and footer are repeated in every .html file: change all four
+-->
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>LIF — Laser-Induced Fluorescence | Lumen</title>
 <meta name="description" content="Planar Laser-Induced Fluorescence for 2D scalar, radical and temperature measurements in reactive and non-reactive flows. Quantitative OH-LIF with quenching and VET corrections." />
+<!-- EDIT: replace with your GitHub Pages address -->
 <link rel="canonical" href="https://your-domain.example/lif.html" />
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<canvas id="gl"></canvas>
-<div class="grain"></div>
 
+<!-- EDIT: top menu -->
 <nav>
   <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
   <ul>
@@ -31,6 +36,7 @@
 
 <main>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="page-hero">
     <div class="kicker reveal">Technique № 02 · Fluorescence</div>
     <h1 class="reveal">Laser-Induced<br/><em>Fluorescence</em>.</h1>
@@ -39,6 +45,7 @@
     </p>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 01 — Principle</div>
@@ -52,12 +59,15 @@
         <p>Quantitative work therefore requires careful choice of excitation scheme, correction for laser absorption across the field, and — especially for radicals such as OH — correction for collisional quenching and vibrational energy transfer (VET).</p>
       </div>
 <div class="reveal">
-  <figure style="margin:0; aspect-ratio: 4/5; background:var(--ink); position:relative; overflow:hidden;">
-    <img src="assets/LIF.png" alt="LIF optical setup" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#0c0d10;" />
+  <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
+  <figure>
+    <!-- EDIT: add assets/LIF.png, then replace the next line with <img src="assets/LIF.png" alt="LIF optical setup"> -->
+    <div class="placeholder">PLIF optical layout (assets/LIF.png)</div>
     <figcaption>Fig. 01 — Optical layout of the PLIF bench</figcaption>
   </figure>
 </div>
 
+    </div>
     <dl class="specs reveal">
       <div class="cell"><dt>Excitation</dt><dd>Nd:YAG · UV</dd></div>
       <div class="cell"><dt>Target</dt><dd>OH · acetone · NO…</dd></div>
@@ -66,6 +76,7 @@
     </dl>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 02 — Reactive flows</div>
@@ -74,6 +85,7 @@
     <div class="prose reveal">
       <p>At PC2A we established a quantitative OH-LIF methodology that incorporates collisional quenching and vibrational energy transfer corrections, enabling accurate OH radical measurements in atmospheric hydrogen flames.</p>
       <p>In parallel, a quantitative chemiluminescence framework was developed that links excited-state radical emissions to ground-state radical populations, turning naturally occurring chemiluminescence into a quantitative diagnostic rather than a purely qualitative indicator.</p>
+      <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
       <figure>
         <div class="placeholder">OH-LIF image or hydrogen flame · drop into assets/</div>
         <figcaption>Fig. 02 — Quantitative OH field (placeholder)</figcaption>
@@ -81,6 +93,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 03 — Non-reactive imaging</div>
@@ -96,6 +109,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 04 — The bench</div>
@@ -106,6 +120,7 @@
       <p>A Q-switched Nd:YAG (often frequency-doubled or -quadrupled) provides the UV pulse. Cylindrical and spherical lenses form the thin sheet; energy is monitored shot-to-shot.</p>
       <h3>Collection &amp; processing</h3>
       <p>A UV-capable lens, spectral filtering to reject scatter, gated intensifier and scientific CCD. Every image is dark-subtracted, flat-fielded, energy-normalised and, for quantitative campaigns, corrected for laser absorption and collisional effects.</p>
+      <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
       <figure>
         <div class="placeholder">LIF bench or raw single-shot image · drop into assets/</div>
         <figcaption>Fig. 03 — Laboratory layout / single-shot fluorescence (placeholder)</figcaption>
@@ -113,6 +128,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 05 — Further reading</div>
@@ -139,6 +155,7 @@
 
 </main>
 
+<!-- EDIT: footer links -->
 <footer>
   <div class="foot-top">
     <div class="foot-brand">Lumen<em>.</em></div>
@@ -148,23 +165,9 @@
   </div>
   <div class="foot-bottom">
     <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
-    <div>Class 1 laser product · eyewear on.</div>
+    <div>Laser diagnostics for reacting and non-reacting flows</div>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="gl.js"></script>
-<script>
-  const els = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e, i) => {
-      if (e.isIntersecting) {
-        setTimeout(() => e.target.classList.add('in'), i * 35);
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  els.forEach(el => io.observe(el));
-</script>
 </body>
 </html>
