@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Text: change the words between tags, e.g. <p>your text</p>
+  - Search "EDIT" to jump to editable blocks
+  - Colours, fonts, sizes: top of style.css
+  - Images: put files in assets/ and use <img src="assets/name.jpg" alt="description">
+  - Menu and footer are repeated in every .html file: change all four
+-->
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>CRDS — Cavity Ring-Down Spectroscopy | Lumen</title>
 <meta name="description" content="Cavity Ring-Down Spectroscopy for quantitative absorption measurements in reactive and non-reactive flows. NH₂ radicals in ammonia flames, species in jets, absolute concentrations." />
+<!-- EDIT: replace with your GitHub Pages address -->
 <link rel="canonical" href="https://your-domain.example/crds.html" />
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<canvas id="gl"></canvas>
-<div class="grain"></div>
 
+<!-- EDIT: top menu -->
 <nav>
   <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
   <ul>
@@ -31,6 +36,7 @@
 
 <main>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="page-hero">
     <div class="kicker reveal">Technique № 01 · Absorption</div>
     <h1 class="reveal">Cavity <em>Ring-Down</em><br/>Spectroscopy.</h1>
@@ -39,15 +45,17 @@
     </p>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 01 — Principle</div>
       <h2 class="section-title">The <em>photon</em> as a clock.</h2>
     </div>
 
-<div class="reveal">
-  <figure style="margin:0; aspect-ratio: 4/5; background:var(--ink); position:relative; overflow:hidden;">
-    <img src="assets/crds_animation.gif" alt="CRDS process animation" style="position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#0c0d10;" />
+<div class="reveal wide-figure">
+  <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
+  <figure>
+    <img src="assets/crds_animation.gif" alt="CRDS process animation" />
     <figcaption>Fig. 01 — Cavity ring-down process</figcaption>
   </figure>
 </div>
@@ -60,6 +68,7 @@
     </dl>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 02 — Reactive flows</div>
@@ -68,6 +77,7 @@
     <div class="prose reveal">
       <p>At PC2A (CNRS–University of Lille) we demonstrated the world’s first non-intrusive, spatially resolved quantitative measurement of NH<sub>2</sub> radicals in low-pressure ammonia/oxygen/nitrogen flames using cavity ring-down spectroscopy, reaching ppm-level concentrations.</p>
       <p>The work required careful treatment of spectral interference, baseline stability and the translation of measured absorption into absolute number density under flame conditions. The same philosophy — absolute absorption without intensity calibration — is transferable to other radicals and to higher-pressure environments when the optical access and cavity design allow.</p>
+      <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
       <figure>
         <div class="placeholder">NH<sub>2</sub> CRDS result or flame photograph · drop into assets/</div>
         <figcaption>Fig. 02 — Quantitative NH<sub>2</sub> in an ammonia flame (placeholder)</figcaption>
@@ -75,6 +85,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 03 — Non-reactive &amp; industrial</div>
@@ -89,6 +100,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 04 — The bench</div>
@@ -99,6 +111,7 @@
       <p>A narrow-linewidth tunable laser (DFB diode or QCL depending on the target transition) is pulsed or rapidly modulated into a high-finesse cavity. Mirror reflectivity and spacer thermal stability set the ultimate baseline. Anti-reflection windows and careful gas handling complete the cell.</p>
       <h3>Detection</h3>
       <p>A fast photodetector behind the output mirror captures individual ring-downs. Averaging and careful wavelength scanning across a well-chosen absorption feature yield the spectrum from which α (and thus number density) is extracted.</p>
+      <!-- EDIT: figure. Replace the image or placeholder, and the caption -->
       <figure>
         <div class="placeholder">Bench photograph · drop into assets/</div>
         <figcaption>Fig. 03 — CRDS bench (placeholder for laboratory image)</figcaption>
@@ -106,6 +119,7 @@
     </div>
   </section>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 05 — Further reading</div>
@@ -132,6 +146,7 @@
 
 </main>
 
+<!-- EDIT: footer links -->
 <footer>
   <div class="foot-top">
     <div class="foot-brand">Lumen<em>.</em></div>
@@ -141,23 +156,9 @@
   </div>
   <div class="foot-bottom">
     <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
-    <div>Class 1 laser product · eyewear on.</div>
+    <div>Laser diagnostics for reacting and non-reacting flows</div>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="gl.js"></script>
-<script>
-  const els = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e, i) => {
-      if (e.isIntersecting) {
-        setTimeout(() => e.target.classList.add('in'), i * 35);
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  els.forEach(el => io.observe(el));
-</script>
 </body>
 </html>
