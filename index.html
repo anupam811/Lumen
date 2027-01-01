@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Anupam Ghosh | Laser diagnostics for combustion</title>
+<meta name="description" content="Laser measurements in flames, sprays and combustors: research, methods and publications of Dr. Anupam Ghosh.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fb;--ink:#14213d;--muted:#52617a;--line:#d5dde8;--flame:#b4530a;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1828;--ink:#e8eef7;--muted:#a3b1c7;--line:#2b3a55;--flame:#ffa24c;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:60rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;margin:0 0 .6rem}
+h1{font-size:clamp(2.2rem,6vw,4rem)}
+h2{font-size:1.8rem;margin-bottom:1.5rem}
+h3{font-size:1.15rem}
+a{color:var(--flame);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding-top:1.25rem;padding-bottom:1.25rem}
+nav a{color:var(--ink)}
+header{padding-top:3rem;padding-bottom:3rem}
+header p{max-width:40rem}
+.muted{color:var(--muted)}
+figure{margin:2rem 0 0}
+svg{display:block;width:100%;height:auto}
+section{border-top:1px solid var(--line);padding:3.5rem 0}
+.row{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;margin-bottom:2rem}
+.row p{margin:0;max-width:38rem}
+.time .row{border-left:3px solid var(--flame);padding-left:1rem}
+li{margin-bottom:.9rem}
+@media (max-width:640px){.row{grid-template-columns:1fr;gap:.25rem}}
+</style>
+</head>
+<body>
+<nav class="wrap" aria-label="Main">
+  <a href="#capabilities">Capabilities</a><a href="#journey">Research journey</a><a href="#media">Lab media</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
+</nav>
+
+<header class="wrap">
+  <h1>Laser measurements where probes can’t go</h1>
+  <p>I’m Dr. Anupam Ghosh, a combustion diagnostics researcher. I use light to measure what happens inside flames, fuel sprays and combustors, with a focus on ammonia and hydrogen.</p>
+  <p class="muted">Postdoctoral Researcher at PC2A, University of Lille / CNRS. Joining IIT Jammu as Assistant Professor from March 2027.</p>
+  <figure>
+    <svg viewBox="0 0 800 180" role="img" aria-label="Schematic of two ring-down signals: light decays faster when molecules in the flame absorb it">
+      <path d="M0 10V170H800" fill="none" stroke="var(--line)" stroke-width="2"/>
+      <path d="M0 15C160 110 380 160 800 166" fill="none" stroke="var(--muted)" stroke-width="3"/>
+      <path d="M0 15C70 130 220 166 800 168" fill="none" stroke="var(--flame)" stroke-width="4"/>
+    </svg>
+    <figcaption class="muted">Cavity ring-down spectroscopy, shown schematically: light trapped between two mirrors fades faster (orange) when molecules absorb it. That change in decay time tells us how much of a species is present.</figcaption>
+  </figure>
+</header>
+
+<main class="wrap">
+<section id="capabilities">
+  <h2>What I can help you measure</h2>
+  <div class="row"><h3>Reactive species</h3><p>Cavity ring-down spectroscopy, laser-induced fluorescence and chemiluminescence imaging for radicals such as NH₂ and OH.</p></div>
+  <div class="row"><h3>Temperature and gases</h3><p>Tunable diode laser absorption spectroscopy and tomography for temperature, water vapour and CO₂.</p></div>
+  <div class="row"><h3>Soot</h3><p>Laser-induced incandescence for soot in engine exhaust.</p></div>
+  <div class="row"><h3>Sprays and droplets</h3><p>High-speed imaging, Mie scattering, phase Doppler and particle tracking methods. These also apply to non-reacting flows.</p></div>
+  <div class="row"><h3>Rigs and analysis</h3><p>Optical chamber and burner design, calibration, image processing, uncertainty analysis, Python and MATLAB.</p></div>
+</section>
+
+<section id="journey" class="time">
+  <h2>Research journey</h2>
+  <div class="row"><h3>IISc Bangalore<br><span class="muted">2015–2021</span></h3><p>I built a high-pressure, high-temperature optical chamber to study how methanol and methanol–diesel emulsion sprays evaporate and micro-explode.</p></div>
+  <div class="row"><h3>KAUST<br><span class="muted">2021–2022</span></h3><p>I built a low-cost cryogenic burner platform to study flame speed and ignition energy of hydrogen and hydrocarbon fuels at low temperatures.</p></div>
+  <div class="row"><h3>University of Manchester<br><span class="muted">2022–2024</span></h3><p>I took laser absorption tomography and soot diagnostics from the laboratory to industrial combustor and engine test facilities.</p></div>
+  <div class="row"><h3>University of Lille / CNRS<br><span class="muted">2024 to present</span></h3><p>I develop cavity ring-down methods to quantify short-lived nitrogen species in low-pressure ammonia flames.</p></div>
+</section>
+
+<section id="media">
+  <h2>Lab media</h2>
+  <p>Images and videos from my experiments will be added here.</p>
+  <!-- Image: upload photo.jpg to the repository, then use:
+  <figure><img src="photo.jpg" alt="Describe the image" style="max-width:100%"><figcaption>Caption</figcaption></figure>
+  Video: upload to YouTube, then use:
+  <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Describe the video" style="width:100%;aspect-ratio:16/9;border:0" allowfullscreen></iframe>
+  -->
+</section>
+
+<section id="publications">
+  <h2>Selected publications</h2>
+  <ul>
+    <li><a href="https://doi.org/10.1016/j.jaecs.2022.100094">Laminar burning velocity of hydrogen, methane, ethane, ethylene, and propane flames at near-cryogenic temperatures</a>. Applications in Energy and Combustion Science, 2022.</li>
+    <li><a href="https://doi.org/10.1016/j.ijhydene.2022.07.017">Minimum ignition energy of hydrogen-air and methane-air mixtures at temperatures as low as 200 K</a>. International Journal of Hydrogen Energy, 2022.</li>
+    <li><a href="https://doi.org/10.1115/1.4054019">Strategies for improved stability of methanol-in-diesel emulsions</a>. Journal of Energy Resources Technology, 2022.</li>
+    <li><a href="https://doi.org/10.1016/j.fuel.2020.119730">Evaporative spray characteristics of methanol-in-diesel emulsions</a>. Fuel, 2021.</li>
+    <li><a href="https://doi.org/10.1615/AtomizSpr.2022039680">Assessment of micro-explosion of methanol-in-diesel emulsion droplets under engine-like conditions</a>. Atomization and Sprays, 2021.</li>
+    <li><a href="https://doi.org/10.1615/AtomizSpr.2020034377">Measurement of liquid penetration and vapour penetration of evaporating methanol sprays</a>. Atomization and Sprays, 2020.</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Work with me</h2>
+  <p>If you have a measurement problem in a combustor, engine, burner or spray, I’d be glad to discuss it.</p>
+  <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+</section>
+</main>
+</body>
+</html>
