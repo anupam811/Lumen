@@ -1,23 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  HOW TO EDIT THIS PAGE
+  - Text: change the words between tags, e.g. <p>your text</p>
+  - Search "EDIT" to jump to editable blocks
+  - Colours, fonts, sizes: top of style.css
+  - Images: put files in assets/ and use <img src="assets/name.jpg" alt="description">
+  - Menu and footer are repeated in every .html file: change all four
+-->
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>About — Dr. Anupam Ghosh | Lumen</title>
 <meta name="description" content="Research journey, publications and capabilities of Dr. Anupam Ghosh — experimental combustion scientist specialising in quantitative laser diagnostics for reactive flows." />
+<!-- EDIT: replace with your GitHub Pages address -->
 <link rel="canonical" href="https://your-domain.example/about.html" />
 
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/instrument-serif@latest/latin-400-italic.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/jetbrains-mono@latest/latin-400-normal.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/fonts/inter@latest/latin-400-normal.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:wght@400;600&display=swap" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<canvas id="gl"></canvas>
-<div class="grain"></div>
 
+<!-- EDIT: top menu -->
 <nav>
   <div class="brand"><a href="index.html">Lumen<span class="dot">.</span></a></div>
   <ul>
@@ -31,6 +36,7 @@
 
 <main>
 
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="page-hero">
     <div class="kicker reveal">Researcher · Incoming Assistant Professor</div>
     <h1 class="reveal">Dr. Anupam<br/><em>Ghosh</em>.</h1>
@@ -40,6 +46,7 @@
   </section>
 
   <!-- PROFILE -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 01 — Profile</div>
@@ -52,6 +59,7 @@
   </section>
 
   <!-- JOURNEY -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 02 — Journey</div>
@@ -107,6 +115,7 @@
   </section>
 
   <!-- WHAT I CAN HELP MEASURE -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 03 — Capability</div>
@@ -141,6 +150,7 @@
   </section>
 
   <!-- PUBLICATIONS -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section>
     <div class="section-head reveal">
       <div class="section-num">§ 04 — Publications</div>
@@ -201,6 +211,7 @@
   </section>
 
   <!-- CONTACT -->
+  <!-- EDIT: section (copy from <section> to </section> to add another) -->
   <section class="cta-block" id="contact">
     <div class="section-num reveal" style="margin-bottom: 40px;">§ 05 — Contact</div>
     <h2 class="section-title reveal" style="font-size: clamp(40px, 6.5vw, 100px);">Let’s discuss the<br/>next <em>measurement</em>.</h2>
@@ -219,6 +230,7 @@
 
 </main>
 
+<!-- EDIT: footer links -->
 <footer>
   <div class="foot-top">
     <div class="foot-brand">Lumen<em>.</em></div>
@@ -247,23 +259,9 @@
   </div>
   <div class="foot-bottom">
     <div>© 2027 · Dr. Anupam Ghosh · Lumen</div>
-    <div>Class 1 laser product · eyewear on.</div>
+    <div>Laser diagnostics for reacting and non-reacting flows</div>
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="gl.js"></script>
-<script>
-  const els = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e, i) => {
-      if (e.isIntersecting) {
-        setTimeout(() => e.target.classList.add('in'), i * 35);
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  els.forEach(el => io.observe(el));
-</script>
 </body>
 </html>
